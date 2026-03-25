@@ -1,1 +1,2 @@
 "Basic Git commands" 
+Git checkout -b branchname is used to create a new branh and switch to it.
